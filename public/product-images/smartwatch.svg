@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" rx="24" ry="24" fill="#0f172a"/>
+  <rect x="96" y="46" width="108" height="108" rx="28" ry="28" fill="#f8fafc"/>
+  <circle cx="150" cy="100" r="42" fill="#0f172a"/>
+  <rect x="146" y="72" width="8" height="36" rx="4" ry="4" fill="#f8fafc"/>
+  <rect x="150" y="100" width="24" height="8" rx="4" ry="4" fill="#f8fafc" transform="rotate(90 162 104)"/>
+  <text x="150" y="38" text-anchor="middle" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22">Smartwatch</text>
+</svg>
