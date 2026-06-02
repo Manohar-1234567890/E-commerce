@@ -1,70 +1,118 @@
-# E-Shop React E-commerce
+# E-Shop React E-Commerce Application
 
-A responsive e-commerce web application built with React and Vite. The app uses the Platzi Fake API to dynamically render products, categories, prices, images, and descriptions.
+A modern and responsive E-Commerce web application built using React and Vite. The application fetches product data from the Platzi Fake API and provides a complete shopping experience including product browsing, searching, filtering, cart management, and order tracking.
 
 ## Features
 
-- Product listing with dynamic data from the Platzi Fake API
-- Product detail pages with full product information
-- Add to cart, quantity update, and item removal
-- Cart summary and mock checkout flow
-- Order history preview and order detail pages
-- Search, category filtering, and sort options
-- Responsive design for desktop, tablet, and mobile
-- Local storage persistence for cart and orders
+* Dynamic product listing using Platzi Fake API
+* Product detail pages with images, descriptions, and pricing
+* Add products to cart
+* Update product quantities in cart
+* Remove products from cart
+* Search products by name
+* Filter products by category
+* Sort products based on different criteria
+* Order summary and mock checkout process
+* Order history and order details pages
+* Responsive design for mobile, tablet, and desktop devices
+* Local Storage integration for cart and order persistence
 
-## Technologies
+## Technologies Used
 
-- React
-- Vite
-- React Router DOM
-- JavaScript
-- Fetch API
-- CSS Grid and Flexbox
+* React.js
+* Vite
+* React Router DOM
+* JavaScript (ES6+)
+* Fetch API
+* Context API
+* CSS3
+* CSS Grid
+* Flexbox
+* Local Storage
 
-## Getting Started
+## Project Structure
 
-### Install dependencies
+```text
+src/
+├── components/      # Reusable UI components
+├── pages/           # Application pages
+├── context/         # Global state management
+├── utils/           # API helper functions
+├── App.jsx          # Main application routes
+├── main.jsx         # Entry point
+└── index.css        # Global styles
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+Navigate to the project folder:
+
+```bash
+cd E-commerce
+```
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-### Start development server
+## Running the Application
+
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-### Build for production
+The application will be available at:
+
+```text
+http://localhost:5173
+```
+
+## Production Build
+
+Create a production build:
 
 ```bash
 npm run build
 ```
 
-### Preview production build
+Preview the production build:
 
 ```bash
 npm run preview
 ```
 
-## API
+## API Endpoints
 
-The app fetches product and category information from the Fake API by Platzi:
+The application uses the Platzi Fake API:
 
-- https://fakeapi.platzi.com/api/products/
-- https://fakeapi.platzi.com/api/products/{id}
-- https://fakeapi.platzi.com/api/categories
+* Products: https://fakeapi.platzi.com/api/products
+* Product Details: https://fakeapi.platzi.com/api/products/{id}
+* Categories: https://fakeapi.platzi.com/api/categories
 
-## Project Structure
+## Future Enhancements
 
-- src/App.jsx — route configuration and main layout
-- src/context/CartContext.jsx — cart and order state management
-- src/pages/ — page components for home, product details, cart, checkout, and orders
-- src/components/ — reusable UI components
-- src/utils/api.js — API helper functions
-- src/index.css — global application styling
+* User Authentication
+* Wishlist Functionality
+* Payment Gateway Integration
+* Product Reviews and Ratings
+* Backend Database Integration
+* Admin Dashboard
 
-## Notes
+## Project Goal
 
-This project provides a mock checkout flow only. No payment gateway integration is included.
+The main goal of this project is to demonstrate modern frontend development skills using React by building a fully responsive e-commerce application with dynamic API integration, state management, routing, and local storage functionality.
+
+## Author
+
+Manohar Chellaboina
+Frontend Developer
